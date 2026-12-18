@@ -1,15 +1,14 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" alt="Abstract navy, cobalt and aqua technology banner" width="100%" />
+  <img src="./duobrains-logo.png" alt="DuoBrains — Digital Solutions Studio" width="560" />
 
-# Abubakar Zahid
+  <h3>WordPress Websites, Stores, Listings & Bookings</h3>
 
-### WordPress Developer · Digital Creator
+  <p><strong>Abubakar Zahid</strong> · WordPress Website Developer · Founder, DuoBrains</p>
 
-I build modern WordPress websites, dynamic content experiences, and practical digital solutions.
-
-[![GitHub](https://img.shields.io/badge/GitHub-iabubakarzahid-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/iabubakarzahid)
-[![Profile Views](https://komarev.com/ghpvc/?username=iabubakarzahid&style=flat-square&color=14B8A6&label=PROFILE+VIEWS)](https://github.com/iabubakarzahid)
+  <a href="https://wa.me/923260760139"><img src="https://img.shields.io/badge/WhatsApp-Chat_with_me-071A33?style=for-the-badge&logo=whatsapp&logoColor=00D9C0" alt="Chat on WhatsApp" /></a>
+  <a href="#featured-work"><img src="https://img.shields.io/badge/View-Featured_Work-00AEEF?style=for-the-badge&logoColor=white" alt="View featured work" /></a>
+  <a href="#pricing"><img src="https://img.shields.io/badge/Packages-From_%24300-1B3BFF?style=for-the-badge&logoColor=white" alt="Packages from $300" /></a>
 
 </div>
 
@@ -17,72 +16,68 @@ I build modern WordPress websites, dynamic content experiences, and practical di
 
 ## About
 
-I'm a WordPress website designer and developer focused on building responsive websites with thoughtful layouts, useful functionality, and dynamic content.
+I build fast, clean WordPress websites for businesses — full sites, online stores, property listings, and booking websites that are easy to manage and built to get enquiries. Every site is responsive, easy for you to update yourself, and set up so visitors can contact you or buy from you without friction.
 
-My current work centres on:
+## What I Do
 
-- **WordPress development** — business websites, landing pages, and website redesigns.
-- **Elementor Pro** — custom page layouts, responsive sections, and reusable templates.
-- **JetEngine** — dynamic content, custom listings, and structured content experiences.
-- **WooCommerce** — e-commerce layouts and store functionality.
-- **Frontend development** — HTML, CSS, and JavaScript for custom interface improvements.
+| Service | What you get |
+|---|---|
+| **Full Website Builds** | Complete WordPress websites, planned, designed, and launched end to end |
+| **Landing Pages & Layout Fixes** | High-converting landing pages and fixes for broken layouts and mobile issues |
+| **JetEngine Custom Post Types & Fields** | Dynamic websites with custom content types, listings, and filters |
+| **WooCommerce Stores** | Online stores with products, payments, and checkout set up properly |
+| **Property / Real Estate Sites** | Listing websites with search, filters, and enquiry forms |
+| **Booking Websites** | Appointment and service bookings built into your site |
 
-I'm interested in growing beyond traditional websites into web applications, mobile apps, and software products.
+## Featured Work
 
-## What I Work With
+| Project | Type | Live Site |
+|---|---|---|
+| **Prana Professional Counseling** | Therapy & Counseling Website | [pranapc.com](https://pranapc.com) |
+| **Robin L. Hendrix** | Personal / Professional Website | [robinlhendrix.com](https://robinlhendrix.com) |
+| **Mobimart** | WooCommerce Store | [mobimart.pk](https://mobimart.pk) |
+
+## Tech I Work With
 
 <div align="center">
 
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
-![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111827)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+  <img src="https://img.shields.io/badge/WordPress-071A33?style=for-the-badge&logo=wordpress&logoColor=00D9C0" alt="WordPress" />
+  <img src="https://img.shields.io/badge/WooCommerce-071A33?style=for-the-badge&logo=woocommerce&logoColor=00D9C0" alt="WooCommerce" />
+  <img src="https://img.shields.io/badge/JetEngine-071A33?style=for-the-badge&logoColor=00D9C0" alt="JetEngine" />
+  <img src="https://img.shields.io/badge/Elementor-071A33?style=for-the-badge&logo=elementor&logoColor=00D9C0" alt="Elementor" />
+  <img src="https://img.shields.io/badge/PHP-071A33?style=for-the-badge&logo=php&logoColor=00AEEF" alt="PHP" />
+  <img src="https://img.shields.io/badge/JavaScript-071A33?style=for-the-badge&logo=javascript&logoColor=00AEEF" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/MySQL-071A33?style=for-the-badge&logo=mysql&logoColor=00AEEF" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git_&_GitHub-071A33?style=for-the-badge&logo=github&logoColor=white" alt="Git and GitHub" />
 
 </div>
 
-## Current Focus
+## Pricing
 
-- Building stronger frontend development fundamentals.
-- Creating more advanced dynamic WordPress experiences with JetEngine.
-- Improving code quality, responsive behaviour, and website performance.
-- Exploring the foundations of web applications and software development.
+| Package | Price |
+|---|---|
+| Static Website (5 pages) | **$300** |
+| Dynamic JetEngine Website (5 pages) | **$650** |
+| Custom Project | Fixed quote |
 
-## GitHub Overview
+## GitHub Stats
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=iabubakarzahid&show_icons=true&hide_border=true&bg_color=0B132B&title_color=14B8A6&icon_color=2563EB&text_color=E5E7EB&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iabubakarzahid&layout=compact&hide_border=true&bg_color=0B132B&title_color=14B8A6&text_color=E5E7EB" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=iabubakarzahid&show_icons=true&bg_color=071A33&title_color=00D9C0&text_color=EAF4FF&icon_color=00AEEF&border_color=12325C" alt="Abubakar Zahid GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iabubakarzahid&layout=compact&bg_color=071A33&title_color=00D9C0&text_color=EAF4FF&border_color=12325C" alt="Top languages" />
 
 </div>
 
-<div align="center">
+## Connect
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=iabubakarzahid&hide_border=true&background=0B132B&ring=2563EB&fire=14B8A6&currStreakLabel=14B8A6&sideLabels=E5E7EB&dates=94A3B8&currStreakNum=E5E7EB&sideNums=E5E7EB" alt="GitHub contribution streak" />
-
-</div>
-
-## Featured Projects
-
-<!--
-After creating or choosing your best public repositories, replace this note with
-3–4 short project entries. Use real repository links and describe your own work.
--->
-
-I'm building and refining projects to demonstrate my approach to web design, dynamic content, and frontend development. Check the **Repositories** tab for the latest public work.
-
-## Let's Connect
-
-- GitHub: [@iabubakarzahid](https://github.com/iabubakarzahid)
+- **WhatsApp:** [+92 326 0760139](https://wa.me/923260760139)
+- **GitHub:** [@iabubakarzahid](https://github.com/iabubakarzahid)
 
 <div align="center">
 
-**Design with purpose. Build with clarity. Keep learning.**
-
-<sub>Midnight Navy · Cobalt Blue · Aqua Teal</sub>
+  <strong>DuoBrains — Digital Solutions Studio</strong>
+  <br />
+  <em>Available for new projects — message me on WhatsApp to get started.</em>
 
 </div>
