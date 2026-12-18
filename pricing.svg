@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-label="DuoBrains pricing">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00D9C0"/><stop offset=".52" stop-color="#00AEEF"/><stop offset="1" stop-color="#1B3BFF"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="1000" height="420" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="420" fill="#071A33"/>
+    <rect width="1000" height="8" fill="url(#g)"/>
+    <circle cx="500" cy="440" r="230" fill="#00AEEF" opacity=".09"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <!-- Static -->
+    <rect x="40" y="44" width="288" height="332" rx="20" fill="#0B2749" stroke="#1B3A5C" stroke-width="1.5"/>
+    <text x="70" y="98" font-size="23" font-weight="700" fill="#FFFFFF">Static Website</text>
+    <text x="70" y="168" font-size="56" font-weight="800" fill="#00D9C0">$300</text>
+    <text x="70" y="200" font-size="18" fill="#B9D2EA">5 pages · fixed price</text>
+    <line x1="70" y1="226" x2="298" y2="226" stroke="#1B3A5C" stroke-width="1.5"/>
+    <text x="70" y="262" font-size="18" fill="#EAF4FF">5-page WordPress website</text>
+    <text x="70" y="296" font-size="18" fill="#EAF4FF">Responsive on all devices</text>
+    <text x="70" y="330" font-size="18" fill="#EAF4FF">Contact form + WhatsApp</text>
+
+    <!-- Dynamic -->
+    <rect x="356" y="44" width="288" height="332" rx="20" fill="#0E2F57" stroke="url(#g)" stroke-width="3"/>
+    <rect x="396" y="66" width="208" height="34" rx="17" fill="url(#g)"/>
+    <text x="500" y="89" font-size="16" font-weight="800" letter-spacing="1.5" fill="#03202B" text-anchor="middle">MOST POPULAR</text>
+    <text x="386" y="140" font-size="23" font-weight="700" fill="#FFFFFF">Dynamic JetEngine</text>
+    <text x="386" y="170" font-size="23" font-weight="700" fill="#FFFFFF">Website</text>
+    <text x="386" y="238" font-size="56" font-weight="800" fill="#00AEEF">$650</text>
+    <text x="386" y="268" font-size="18" fill="#B9D2EA">5 pages · fixed price</text>
+    <text x="386" y="306" font-size="18" fill="#EAF4FF">JetEngine post types &amp; fields</text>
+    <text x="386" y="338" font-size="18" fill="#EAF4FF">Listings, search &amp; filters</text>
+
+    <!-- Custom -->
+    <rect x="672" y="44" width="288" height="332" rx="20" fill="#0B2749" stroke="#1B3A5C" stroke-width="1.5"/>
+    <text x="702" y="98" font-size="23" font-weight="700" fill="#FFFFFF">Custom Project</text>
+    <text x="702" y="158" font-size="42" font-weight="800" fill="#8FA6FF">Fixed quote</text>
+    <text x="702" y="200" font-size="18" fill="#B9D2EA">Scoped to your project</text>
+    <line x1="702" y1="226" x2="930" y2="226" stroke="#1B3A5C" stroke-width="1.5"/>
+    <text x="702" y="262" font-size="18" fill="#EAF4FF">Stores, property &amp; booking</text>
+    <text x="702" y="296" font-size="18" fill="#EAF4FF">Larger requirements</text>
+    <text x="702" y="330" font-size="18" fill="#EAF4FF">Price agreed upfront</text>
+  </g>
+</svg>

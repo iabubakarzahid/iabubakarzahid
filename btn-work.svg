@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 60" role="img" aria-label="View featured work">
+  <rect width="340" height="60" rx="30" fill="#071A33"/>
+  <circle cx="42" cy="30" r="7" fill="#00D9C0"/>
+  <text x="182" y="38" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">View Featured Work</text>
+</svg>
