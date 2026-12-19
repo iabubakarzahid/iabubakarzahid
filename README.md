@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./duobrains-logo.png" alt="DuoBrains — Digital Solutions Studio" width="560" />
+  <img src="./duobrains-logo.svg" alt="DuoBrains — Digital Solutions Studio" width="560" />
 
   <h3>WordPress Websites, Stores, Listings & Bookings</h3>
 

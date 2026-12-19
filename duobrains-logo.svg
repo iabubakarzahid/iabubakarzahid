@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 176" role="img" aria-label="DuoBrains — Digital Solutions Studio">
+  <defs>
+    <linearGradient id="arc" x1="0" y1="0" x2="1" y2=".65">
+      <stop offset="0" stop-color="#E7D7B4"/><stop offset=".52" stop-color="#C8A96A"/>
+      <stop offset=".84" stop-color="#6FA98D"/><stop offset="1" stop-color="#14967A"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B7A63"/><stop offset="1" stop-color="#23C79E"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A5F4D"/><stop offset="1" stop-color="#17B28E"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4 8)">
+    <path d="M16 12 H80 C118 12 146 38 150 72 L118 88 C112 58 96 42 72 42 H16 Z" fill="url(#arc)"/>
+    <path d="M24 60 H58 L94 92 L66 108 L38 82 H24 Z" fill="url(#fold)"/>
+    <path d="M12 148 L118 82 C136 94 146 112 142 130 C138 142 126 148 108 148 Z" fill="url(#leaf)"/>
+  </g>
+  <text x="188" y="104" font-family="Manrope, Arial, Helvetica, sans-serif" font-size="76" font-weight="800" letter-spacing="-2"><tspan fill="#0E3B2E">Duo</tspan><tspan fill="#0B7A63">Brains</tspan></text>
+  <text x="193" y="146" font-family="Manrope, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="6.4" fill="#0E3B2E">DIGITAL SOLUTIONS STUDIO</text>
+</svg>

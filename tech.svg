@@ -1,34 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 196" role="img" aria-label="Tech DuoBrains works with">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 354" role="img" aria-label="Tech DuoBrains works with: WordPress, WooCommerce, JetEngine, Elementor, PHP, JavaScript, MySQL, Git and GitHub">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#00D9C0"/><stop offset=".52" stop-color="#00AEEF"/><stop offset="1" stop-color="#1B3BFF"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F3E6"/><stop offset=".55" stop-color="#F7F3E6"/><stop offset="1" stop-color="#F7F3E6"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C8A96A"/><stop offset=".52" stop-color="#14967A"/><stop offset="1" stop-color="#0E3B2E"/>
     </linearGradient>
-    <clipPath id="c"><rect width="1000" height="196" rx="24"/></clipPath>
+    <radialGradient id="g1"><stop offset="0" stop-color="#C8A96A" stop-opacity="0.14"/><stop offset="1" stop-color="#C8A96A" stop-opacity="0"/></radialGradient><radialGradient id="g2"><stop offset="0" stop-color="#14967A" stop-opacity="0.14"/><stop offset="1" stop-color="#14967A" stop-opacity="0"/></radialGradient>
   </defs>
-  <g clip-path="url(#c)">
-    <rect width="1000" height="196" fill="#071A33"/>
-    <rect width="1000" height="8" fill="url(#g)"/>
-  </g>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#FFFFFF" text-anchor="middle">
-    <g>
-      <rect x="48" y="36" width="214" height="58" rx="29" fill="#0B2749" stroke="#1B3A5C" stroke-width="1.5"/>
-      <circle cx="82" cy="65" r="6" fill="#00D9C0"/><text x="163" y="73">WordPress</text>
-      <rect x="278" y="36" width="214" height="58" rx="29" fill="#0B2749" stroke="#1B3A5C" stroke-width="1.5"/>
-      <circle cx="312" cy="65" r="6" fill="#00AEEF"/><text x="393" y="73">WooCommerce</text>
-      <rect x="508" y="36" width="214" height="58" rx="29" fill="#0B2749" stroke="#1B3A5C" stroke-width="1.5"/>
-      <circle cx="542" cy="65" r="6" fill="#00D9C0"/><text x="623" y="73">JetEngine</text>
-      <rect x="738" y="36" width="214" height="58" rx="29" fill="#0B2749" stroke="#1B3A5C" stroke-width="1.5"/>
-      <circle cx="772" cy="65" r="6" fill="#4D6BFF"/><text x="853" y="73">Elementor</text>
-    </g>
-    <g>
-      <rect x="48" y="110" width="214" height="58" rx="29" fill="#0B2749" stroke="#1B3A5C" stroke-width="1.5"/>
-      <circle cx="82" cy="139" r="6" fill="#00AEEF"/><text x="163" y="147">PHP</text>
-      <rect x="278" y="110" width="214" height="58" rx="29" fill="#0B2749" stroke="#1B3A5C" stroke-width="1.5"/>
-      <circle cx="312" cy="139" r="6" fill="#00D9C0"/><text x="393" y="147">JavaScript</text>
-      <rect x="508" y="110" width="214" height="58" rx="29" fill="#0B2749" stroke="#1B3A5C" stroke-width="1.5"/>
-      <circle cx="542" cy="139" r="6" fill="#4D6BFF"/><text x="623" y="147">MySQL</text>
-      <rect x="738" y="110" width="214" height="58" rx="29" fill="#0B2749" stroke="#1B3A5C" stroke-width="1.5"/>
-      <circle cx="772" cy="139" r="6" fill="#00AEEF"/><text x="853" y="147">Git &amp; GitHub</text>
-    </g>
+  <rect width="1000" height="100%" fill="url(#bg)"/>
+  <ellipse cx="500" cy="420" rx="700" ry="320" fill="url(#g1)"/><ellipse cx="1010" cy="40" rx="420" ry="260" fill="url(#g2)"/>
+  <polygon points="560,0 1000,0 1000,150 760,0" fill="#14967A" opacity=".07"/>
+  <rect width="1000" height="7" fill="url(#accent)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="56" y="66" font-size="16" font-weight="800" letter-spacing="3.5" fill="#0B7A63">TECH I WORK WITH</text>
+    <text x="54" y="112" font-size="38" font-weight="800" fill="#0E3B2E">Tech I Work With</text>
+    <rect x="56" y="128" width="76" height="6" rx="3" fill="url(#accent)"/>
+    <rect x="61" y="162" width="206" height="62" rx="31" fill="#FFFFFF" fill-opacity=".85" stroke="url(#accent)" stroke-width="1.5"/>
+    <circle cx="88" cy="193" r="6" fill="#C8A96A"/>
+    <text x="178" y="201" font-size="21" font-weight="800" fill="#0E3B2E" text-anchor="middle">WordPress</text>
+    <rect x="285" y="162" width="206" height="62" rx="31" fill="#FFFFFF" fill-opacity=".85" stroke="url(#accent)" stroke-width="1.5"/>
+    <circle cx="312" cy="193" r="6" fill="#14967A"/>
+    <text x="402" y="201" font-size="19.5" font-weight="800" fill="#0E3B2E" text-anchor="middle">WooCommerce</text>
+    <rect x="509" y="162" width="206" height="62" rx="31" fill="#FFFFFF" fill-opacity=".85" stroke="url(#accent)" stroke-width="1.5"/>
+    <circle cx="536" cy="193" r="6" fill="#C8A96A"/>
+    <text x="626" y="201" font-size="21" font-weight="800" fill="#0E3B2E" text-anchor="middle">JetEngine</text>
+    <rect x="733" y="162" width="206" height="62" rx="31" fill="#FFFFFF" fill-opacity=".85" stroke="url(#accent)" stroke-width="1.5"/>
+    <circle cx="760" cy="193" r="6" fill="#0E3B2E"/>
+    <text x="850" y="201" font-size="21" font-weight="800" fill="#0E3B2E" text-anchor="middle">Elementor</text>
+    <rect x="61" y="244" width="206" height="62" rx="31" fill="#FFFFFF" fill-opacity=".85" stroke="url(#accent)" stroke-width="1.5"/>
+    <circle cx="88" cy="275" r="6" fill="#14967A"/>
+    <text x="178" y="283" font-size="21" font-weight="800" fill="#0E3B2E" text-anchor="middle">PHP</text>
+    <rect x="285" y="244" width="206" height="62" rx="31" fill="#FFFFFF" fill-opacity=".85" stroke="url(#accent)" stroke-width="1.5"/>
+    <circle cx="312" cy="275" r="6" fill="#C8A96A"/>
+    <text x="402" y="283" font-size="21" font-weight="800" fill="#0E3B2E" text-anchor="middle">JavaScript</text>
+    <rect x="509" y="244" width="206" height="62" rx="31" fill="#FFFFFF" fill-opacity=".85" stroke="url(#accent)" stroke-width="1.5"/>
+    <circle cx="536" cy="275" r="6" fill="#0E3B2E"/>
+    <text x="626" y="283" font-size="21" font-weight="800" fill="#0E3B2E" text-anchor="middle">MySQL</text>
+    <rect x="733" y="244" width="206" height="62" rx="31" fill="#FFFFFF" fill-opacity=".85" stroke="url(#accent)" stroke-width="1.5"/>
+    <circle cx="760" cy="275" r="6" fill="#14967A"/>
+    <text x="850" y="283" font-size="19.5" font-weight="800" fill="#0E3B2E" text-anchor="middle">Git &amp; GitHub</text>
+
   </g>
 </svg>
